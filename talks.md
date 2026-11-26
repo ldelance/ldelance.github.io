@@ -7,7 +7,7 @@ nav_order: 4
 
 ### International conferences
 
-- 2026 (upcoming): **ECIS**, Granada, Spain.   
+- 2026: **ECIS**, Granada, Spain.   
 Contact Line Instabilities in Sliding Viscoelastic Drops
 
 - 2025: **Fluids and Complexity 4**, Nice, France.   
@@ -55,18 +55,22 @@ Fonctionnement des additifs anti-mousses organiques.
 Interfacial dynamics of a surfactant-laden drop flowing through a contraction.
 
 ### Invited seminars
+- 2026: **Laboratoire de Physique des Solides**, université Paris-Saclay, France.
+
+- 2026: **Centre de Recherche Paul Pascal**, Bordeaux, France.
 
 - 2026: **Institut Charles Sadron** (Physics department), Strasbourg, France.
 
 - 2025: **Institut de Physique de Rennes** (Soft matter department), France.
 
-- 2023: **laboratoire de Physique des Solides** (team Soft Interface), université Paris-Saclay, France.
+- 2023: **Laboratoire de Physique des Solides** (team Soft Interface), université Paris-Saclay, France.
   
 - 2023: **Soft Materials department** (Jan Vermant), ETH Zürich, Switzerland.
   
 - 2022: **Butt's group**, Max Planck Institute for Polymer Research, Mainz, Germany.
 
 # Poster
+- 2026: **Journées de la matière condensée**, Toulouse, France.
 
 - 2026: **Microfluidic Horizons**, Padova, Italy.   
 
