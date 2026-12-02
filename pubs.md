@@ -6,6 +6,11 @@ nav_order: 3
 
 # Publications
 
+### 9. Contribution of nanoscopic defects on drop friction and contact angle hysteresis
+
+D. Cortés, **L. Delance**, Y. Xiang, L. Jian, K. Koynov, H. J. Butt   
+*Droplet*, 2026
+
 ### 8. Polyelectrolyte adsorption at the solid-liquid interface favors receding contact line instability
 
 **L. Delance**, D. Díaz, A. G. Balasubramanian, O. Tammisola, K. Koynov, H. J. Butt  
